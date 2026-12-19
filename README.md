@@ -25,29 +25,21 @@
 
 ## 👨‍💻 About Me
 
-```java
-public class AyushPandey {
+I'm a **backend-focused software engineer** and Computer Science undergraduate at **G.L. Bajaj Institute of Technology and Management** (B.Tech CSE, 2023 – 2027, CGPA 8.40). I build AI-powered applications with **Java, Spring Boot and Spring AI**, turning real problems like interview prep, timetable scheduling and web security into secure, scalable backend systems.
 
-    private String role      = "Backend-focused Software Engineer";
-    private String education = "B.Tech CSE @ G.L. Bajaj Institute (2023 – 2027) | CGPA 8.40";
-    private String[] stack   = {"Java 21", "Spring Boot", "Spring AI", "Spring Security", "React"};
-    private String[] focus   = {"RAG Pipelines", "Vector Databases", "LLM Integration", "Scalable REST APIs"};
+<div align="center">
 
-    public String currentMission() {
-        return "Designing production-grade AI-powered backends 🚀";
-    }
+| 🏗️ What I build | 🔐 How I build it | 📈 Track record |
+|:--|:--|:--|
+| AI-powered full-stack applications | Clean REST API design | **3+** production-grade projects deployed |
+| RAG pipelines with vector databases | Stateless JWT authentication and role-based access | **900+** DSA problems solved in Java |
+| LLM integrations (Gemini, Ollama, Grok) | Constraint-based and scalable backend design | Peak LeetCode rating **1740** (top 11.28%) |
 
-    public boolean openToOpportunities() {
-        return true; // internships • collaborations • cool ideas
-    }
-}
-```
+</div>
 
-- 🔭 Built and deployed **3+ production-grade full-stack applications** with RAG, vector search and secure auth
-- 🧠 Solved **900+ DSA problems in Java** · Peak LeetCode rating **1740** (top 11.28%) · 3★ SQL on HackerRank
-- 🏆 **Semi-Finalist**, Hackstasy Hackathon (SRM Institute) among **600 teams**
-- 🤝 Mentored **50+ juniors** in Java, DSA and competitive programming
-- 📬 Open to **internships, collaborations and backend / GenAI roles**
+🏆 Semi-Finalist at **Hackstasy Hackathon** (SRM Institute) among **600 teams**  
+🤝 Mentored **50+ juniors** in Java, DSA and competitive programming  
+📬 Open to **internships, backend / GenAI roles and collaborations**
 
 ---
 
@@ -157,11 +149,14 @@ Automates **web crawling, endpoint discovery, payload testing and vulnerability 
 
 <div align="center">
 
-<img src="https://leetcard.jacoblin.cool/Ayush9605?theme=dark&font=Fira%20Code&ext=heatmap" width="75%" />
-
 | 🧮 Problems Solved | 📈 Peak LeetCode Rating | 🏅 Ranking | 🗄️ SQL |
 |:-:|:-:|:-:|:-:|
-| **900+** (Java) | **1740** | **Top 11.28%** | **[3★ HackerRank](https://www.hackerrank.com/profile/pandey_ayush9605)** |
+| **900+** (Java, across platforms) | **1740** | **Top 11.28%** | **[3★ HackerRank](https://www.hackerrank.com/profile/pandey_ayush9605)** |
+
+<br/>
+
+<a href="https://leetcode.com/u/Ayush9605/"><img src="https://img.shields.io/badge/LeetCode-View_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+<a href="https://www.hackerrank.com/profile/pandey_ayush9605"><img src="https://img.shields.io/badge/HackerRank-View_Profile-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" /></a>
 
 </div>
 
