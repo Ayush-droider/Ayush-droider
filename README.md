@@ -1,7 +1,7 @@
 <!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Ayush%20Pandey&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=Backend%20Engineer%20%E2%80%A2%20Java%20%E2%80%A2%20Spring%20Boot%20%E2%80%A2%20GenAI%20%26%20RAG&descSize=18&descAlignY=60&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Ayush%20Pandey&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=Backend%20Engineer%20%E2%80%A2%20Java%20%E2%80%A2%20Spring%20Boot%20%E2%80%A2%20GenAI%20and%20RAG&descSize=18&descAlignY=60&animation=fadeIn" width="100%" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00F7FF&center=true&vCenter=true&width=720&lines=Building+AI-powered+backend+systems;Java+%7C+Spring+Boot+%7C+Spring+AI+%7C+RAG;900%2B+DSA+problems+solved+in+Java;Peak+LeetCode+rating%3A+1740+%F0%9F%9A%80" alt="Typing SVG" />
@@ -137,10 +137,6 @@ Automates **web crawling, endpoint discovery, payload testing and vulnerability 
 
 <img src="https://streak-stats.demolab.com?user=Ayush-droider&theme=tokyonight&hide_border=true" />
 
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ayush-droider&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph" width="100%" />
-
 </div>
 
 ---
@@ -167,12 +163,6 @@ Automates **web crawling, endpoint discovery, payload testing and vulnerability 
 - 🥇 **Semi-Finalist**, Hackstasy Hackathon by SRM Institute, Ghaziabad (600 teams)
 - 🎓 **Spring Boot Developer & GenAI Certification** (Udemy) · **Data Structures & Algorithms Certification**
 - 🎤 **Mentor** to 50+ juniors in Java, DSA and competitive programming
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Ayush-droider&theme=tokyonight&no-frame=true&no-bg=true&margin-w=12&column=7" />
-
-</div>
 
 ---
 
